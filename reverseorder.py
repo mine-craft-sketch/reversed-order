@@ -1,0 +1,5 @@
+number = int(input("Please enter a number."))
+
+
+for i in range(number, 0, -1):
+    print(i)
